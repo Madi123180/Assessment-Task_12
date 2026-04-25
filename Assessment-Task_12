@@ -1,0 +1,64 @@
+RELATIVE XPATH
+Parent Xpath:
+1.Live Classes:      //p[contains(text(),'LIVE Classes')]/parent::div[@id='solutions']
+2.Courses:           //p[contains(text(),'Courses')]/parent::div[@id='solutions']
+3.Practice:          //p[contains(text(),'Practice')]/parent::div[@id='solutions']
+4.Resources: 	       //p[contains(text(),'Resources')]/parent::div[@id='solutions']
+5.Our Products:		   //p[contains(text(),'Our Products')]/parent::div[@id='solutions']
+6.Login Button:		   //button[@id='login-btn']/parent::div[@class='⭐️3hk5qd-0 flex gap-5 z-50']
+7.Sign up button:    //button[contains(text(),'Sign up')]/parent::div[@class='⭐️3hk5qd-0 flex gap-5 z-50']
+
+Child Xpath:
+1.Live Classes:    //p[contains(text(),'LIVE Classes')]/parent::div[@id='solutions']/child::p
+2.Courses:         //p[contains(text(),'Courses')]/parent::div[@id='solutions']/child::p
+3.Practice:	       //p[contains(text(),'Practice')]/parent::div[@id='solutions']/child::p
+4.Resources: 	     //p[contains(text(),'Resources')]/parent::div[@id='solutions']/child::p
+5.Our Products:		 //p[contains(text(),'Our Products')]/parent::div[@id='solutions']/child::p
+6.Login Button:		 //button[@id='login-btn']/parent::div[@class='⭐️3hk5qd-0 flex gap-5 z-50']/child::button[@id='login-btn']
+7.Sign up button:	 //button[@id='login-btn']/parent::div[@class='⭐️3hk5qd-0 flex gap-5 z-50']/following::button[contains(text(),'Sign up')]
+
+Second Sibling:
+1.Sign up button:	 //button[@id='login-btn']/parent::div[@class='⭐️3hk5qd-0 flex gap-5 z-50']/following::button[contains(text(),'Sign up')]
+
+Parent element of an element with the attribute  “href”
+Xpath:  //*[@href]/parent::*
+
+AXES
+Ancestor elements:
+1.Live Classes:    //p[contains(text(),'LIVE Classes')]/ancestor::*
+2.Courses:         //p[contains(text(),'Courses')]/ancestor::*
+3.Practice:	       //p[contains(text(),'Practice')]/ancestor::*
+4.Resources: 	     //p[contains(text(),'Resources')]/ancestor::*
+5.Our Products:		 //p[contains(text(),'Our Products')]/ancestor::*
+6.Login Button:		 //button[@id='login-btn']/ancestor::*
+7.Sign up button:	 //button[contains(text(),'Sign up')]/ancestor::*
+
+Following Siblings:
+1.Live Classes:    //p[contains(text(),'LIVE Classes')]/following-sibling::*
+2.Courses:         //p[contains(text(),'Courses')]/following-sibling::*
+3.Practice:	       //p[contains(text(),'Practice')]/following-sibling::*
+4.Resources: 	     //p[contains(text(),'Resources')]/following-sibling::*
+5.Our Products:		 //p[contains(text(),'Our Products')]/following-sibling::*
+6.Login Button:		 //button[@id='login-btn']/following-sibling::*
+7.Sign up button:	 //button[contains(text(),'Sign up')]/following-sibling::*
+
+Preceding Elements:
+1.Live Classes:    //p[contains(text(),'LIVE Classes')]/preceding::*
+2.Courses:         //p[contains(text(),'Courses')]/preceding::*
+3.Practice:	       //p[contains(text(),'Practice')]/preceding::*
+4.Resources: 	     //p[contains(text(),'Resources')]/preceding::*
+5.Our Products:		 //p[contains(text(),'Our Products')]/preceding::*
+6.Login Button:		 //button[@id='login-btn']/preceding::*
+7.Sign up button:	 //button[contains(text(),'Sign up')]/preceding::*
+
+
+
+
+
+
+
+
+
+
+
+
